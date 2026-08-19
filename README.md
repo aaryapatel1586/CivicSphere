@@ -63,9 +63,11 @@ CivicSphere is a society management and portal application designed to streamlin
    npm run dev
    ```
 
-## Seeded Login Accounts (Password: password123)
+## Seeded Login Accounts
 
-* **Admin:** `admin`
-* **Resident:** `resident1` or `res_real`
-* **Security Guard:** `guard1`
-* **Worker:** `worker1` (electrical) or `worker2` (plumbing)
+* **Admin:** Username- `admin`, Password- `adminpassword`
+* **Resident:** Username- `res_a102`, Password- `pass-a102`
+* **Security Guard:**
+  * **Dayguard:** Username- `guard1`, Password- `dayguard`
+  * **Nightguard:** Username- `guard2`, Password- `nightguard`
+* **Worker:** Username- `plumber1` (plumbing), Password- `workerpassword`
